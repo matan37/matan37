@@ -1,4 +1,4 @@
-# Hi, I'm Mert
+# Hi, I'm Mert :)))
 
 Computer Science student at the Polish-Japanese Academy of Information Technology (PJATK) in Warsaw.
 I like building things end to end: from raw data or a blank file to something that runs, with the numbers and trade-offs written down.
