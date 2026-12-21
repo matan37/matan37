@@ -1,4 +1,4 @@
-### Hi, I'm Mert :))))))))))))
+### Hi, I'm Mert
 
 Computer Science student at the Polish-Japanese Academy of Information Technology (PJATK) in Warsaw.
 I like building small tools that turn a vague "my PC feels weird" into numbers, and then finding out what's really going on.
